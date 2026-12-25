@@ -4,8 +4,8 @@
   "private": true,
   "author": "Daniel Khan <daniel@khan.io>",
   "scripts": {
-    "start": "node init && node ./server/bin/start",
-    "dev": "node init && nodemon ./server/bin/start"
+    "start": "node initiate && node ./server/bin/start",
+    "dev": "node initiate && nodemon ./server/bin/start"
   },
   "dependencies": {
     "@redis/client": "^1.5.7",

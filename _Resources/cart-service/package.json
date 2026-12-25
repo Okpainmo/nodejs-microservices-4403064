@@ -4,8 +4,8 @@
   "private": true,
   "description": "",
   "scripts": {
-    "start": "node init && node ./bin/start",
-    "dev": "node init && nodemon ./bin/start"
+    "start": "node initiate && node ./bin/start",
+    "dev": "node initiate && nodemon ./bin/start"
   },
   "author": "",
   "license": "ISC",
